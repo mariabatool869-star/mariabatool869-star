@@ -1,8 +1,7 @@
 
-<div align="center">
 
 <div align="center">
-  <img src="./banner.png" alt="Maria Batool | AI & Full-Stack Engineer | Cybersecurity & Applied AI Research" width="100%" />
+  <img src="./Intelligent%20Systems%2C%20Secure%20Engineering.png" width="100%" alt="Maria Batool | AI & Full-Stack Engineer | Cybersecurity & Applied AI Research" />
 </div>
 
 # Maria Batool
